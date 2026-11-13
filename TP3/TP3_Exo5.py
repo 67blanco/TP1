@@ -1,4 +1,4 @@
-user =int(input("Entrez la valeur de la factorielle"))
+user =int(input("Entrez la valeur de la factorielle :"))
 
 print("quel aglo tu veux utiliser ?")
 print("A = aglo boucle for")
