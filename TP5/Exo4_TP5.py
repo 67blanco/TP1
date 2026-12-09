@@ -14,7 +14,6 @@ reste = reste % 2
 
 piece1 = reste
 
-# Affichage du résultat
 print("\nDécomposition de la somme :")
 print(f"Billets de 100 : {billet100}")
 print(f"Billets de 50  : {billet50}")
